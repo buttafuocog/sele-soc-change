@@ -1,0 +1,13 @@
+# results
+outputs/
+__pycache__/
+*.pyc
+# survey data and soil map are not public: only data/synthetic may be committed
+data/*
+!data/synthetic/
+*.xlsx
+*.shp
+*.dbf
+*.shx
+*.gpkg
+!data/synthetic/*.gpkg

@@ -1,0 +1,7 @@
+numpy==2.5.5
+scipy==1.18.1
+pandas
+geopandas>=1.0
+shapely>=2.1
+rasterio
+matplotlib
