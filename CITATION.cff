@@ -3,19 +3,21 @@ message: "If you use this code, please cite it as below."
 type: software
 title: "Joint geostatistical analysis of soil organic carbon change from two non-collocated surveys"
 version: "1.0.0"
+doi: 10.5281/zenodo.25697933
 date-released: "2026-12-27"
 license: MIT
 repository-code: "https://github.com/buttafuocog/sele-soc-change"
 authors:
   - family-names: Buttafuoco
-    given-names: "G."
+    given-names: "Gabriele"
+    orcid: "https://orcid.org/0000-0002-0280-8658"
     affiliation: "National Research Council of Italy, Institute for Agricultural and Forest Systems in the Mediterranean, Rende (CS), Italy"
   - family-names: Rao
-    given-names: "M.A."
+    given-names: "Maria Antonietta"
     affiliation: "University of Naples Federico II, Department of Agricultural Sciences, Portici (NA), Italy"
   - family-names: Perreca
-    given-names: "C."
+    given-names: "Carlo"
     affiliation: "University of Naples Federico II, Department of Agricultural Sciences, Portici (NA), Italy"
   - family-names: Vingiani
-    given-names: "S."
+    given-names: "Simona"
     affiliation: "University of Naples Federico II, Department of Agricultural Sciences, Portici (NA), Italy"

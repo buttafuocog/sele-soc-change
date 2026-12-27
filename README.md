@@ -1,5 +1,7 @@
 # Soil organic carbon change from two non-collocated surveys
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25697933.svg)](https://doi.org/10.5281/zenodo.25697933)
+
 Code for the joint geostatistical analysis of topsoil organic carbon (SOC) measured in 1998 and 2017 at different
 locations in the Sele Plain (southern Italy). The two surveys are analysed together with a joint spatiotemporal model,
 so that the change and its uncertainty account for the spatial pattern they share.
@@ -51,7 +53,7 @@ polynomials), `stmodel.py` (joint model), `simlib.py` (conditional simulation by
 The 1998 values were measured by Walkley-Black and the 2017 values by dry combustion. `fit.py`, `mcmc.py` and
 `simulate.py` are therefore run for recovery factors 1.00, 1.10, 1.20 and 1.32 applied to the 1998 data.
 
-The scripts write the numbers behind the tables and maps. Apart from the soil-group figure, the layout of the published
+The scripts write the numbers behind the tables and maps, but not the experimental variograms. Apart from the soil-group figure, the layout of the published
 figures is not included.
 
 ## Licence
@@ -60,4 +62,5 @@ The code and the synthetic example data are released under the [MIT licence](LIC
 
 ## Citation
 
-Buttafuoco G., Rao M.A., Perreca C., Vingiani S. See [CITATION.cff](CITATION.cff), or "Cite this repository" on GitHub.
+Buttafuoco G., Rao M.A., Perreca C., Vingiani S. (2026). Joint geostatistical analysis of soil organic carbon change from
+two non-collocated surveys (version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25697933
