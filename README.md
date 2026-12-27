@@ -57,3 +57,7 @@ figures is not included.
 ## Licence
 
 The code and the synthetic example data are released under the [MIT licence](LICENSE).
+
+## Citation
+
+Buttafuoco G., Rao M.A., Perreca C., Vingiani S. See [CITATION.cff](CITATION.cff), or "Cite this repository" on GitHub.

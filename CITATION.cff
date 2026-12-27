@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Joint geostatistical analysis of soil organic carbon change from two non-collocated surveys"
+license: MIT
+repository-code: "https://github.com/buttafuocog/sele-soc-change"
+authors:
+  - family-names: Buttafuoco
+    given-names: "G."
+    affiliation: "National Research Council of Italy, Institute for Agricultural and Forest Systems in the Mediterranean, Rende (CS), Italy"
+  - family-names: Rao
+    given-names: "M.A."
+    affiliation: "University of Naples Federico II, Department of Agricultural Sciences, Portici (NA), Italy"
+  - family-names: Perreca
+    given-names: "C."
+    affiliation: "University of Naples Federico II, Department of Agricultural Sciences, Portici (NA), Italy"
+  - family-names: Vingiani
+    given-names: "S."
+    affiliation: "University of Naples Federico II, Department of Agricultural Sciences, Portici (NA), Italy"
