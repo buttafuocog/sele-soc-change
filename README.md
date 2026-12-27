@@ -53,3 +53,7 @@ The 1998 values were measured by Walkley-Black and the 2017 values by dry combus
 
 The scripts write the numbers behind the tables and maps. Apart from the soil-group figure, the layout of the published
 figures is not included.
+
+## Licence
+
+The code and the synthetic example data are released under the [MIT licence](LICENSE).
