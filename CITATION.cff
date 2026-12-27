@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 type: software
 title: "Joint geostatistical analysis of soil organic carbon change from two non-collocated surveys"
+version: "1.0.0"
+date-released: "2026-12-27"
 license: MIT
 repository-code: "https://github.com/buttafuocog/sele-soc-change"
 authors:
